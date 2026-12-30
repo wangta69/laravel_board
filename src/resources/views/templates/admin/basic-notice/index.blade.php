@@ -1,3 +1,4 @@
+{{-- src/resources/views/templates/admin/basic-notice/create.blade.php --}}
 <x-bbs-admin-layout :title="$cfg->name" :path="['게시판 관리', $cfg->name]">
 
     <div class="container">
